@@ -1,0 +1,6 @@
+include README.md
+include LICENSE
+include .env.example
+recursive-include src/aise_practicals/resources *.py
+recursive-include src/aise_practicals/notes *.md
+recursive-include tests *.py
